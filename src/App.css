@@ -1,0 +1,71 @@
+.container {
+  margin: 50px;
+  padding: 25px;
+  background-color: white;
+  text-align: center;
+  border-radius: 9px;
+}
+h1 {
+  color: black;
+}
+.input-box {
+  display: flex;
+  gap: 10px;
+  margin: 20px;
+}
+.input-box input {
+  flex: 1;
+  padding: 10px;
+  border-style: solid;
+  border-radius: 5px;
+}
+button {
+  background-color: palevioletred;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+button:hover {
+  background-color: plum;
+}
+.counts {
+  display: flex;
+  justify-content: space-around;
+  background-color: pink;
+  padding: 15px;
+  border-radius: 8px;
+}
+.counts h3 {
+  color: palevioletred;
+}
+.filters {
+  margin: 20px 0;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.task-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: wheat;
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+}
+.task-item label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.done {
+  text-decoration: line-through;
+  color: gray;
+}
+.clear-btn {
+  margin-top: 15px;
+  background-color: palevioletred;
+}
